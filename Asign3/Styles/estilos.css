@@ -1,0 +1,170 @@
+﻿body {
+    font-family: 'Times New Roman', 'Times New Roman MT', serif;
+    background-color: #D8D8C0; /* Color de fondo de la paleta */
+    color: #000000; /* Texto principal de la paleta */
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* 2. Contenedor Principal (#FFFFFF) */
+.container {
+    background-color: #FFFFFF; /* Fondo blanco de la paleta */
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+    border: 1px solid #000000; /* Borde sutil para enmarcar */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra para dar profundidad sobre el fondo D8D8C0 */
+}
+
+/* 3. Títulos (#1693A5) */
+h2, h3 {
+    color: #1693A5; /* Color de acento de la paleta */
+    border-bottom: 2px solid #1693A5;
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* 4. Formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+    .form-group label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: #000000;
+    }
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #000000; /* Bordes negros según paleta */
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', 'Times New Roman MT', serif; /* Mantener la fuente en los inputs */
+    font-size: 15px;
+    color: #000000;
+}
+
+    .form-control:focus {
+        border: 2px solid #1693A5; /* Resalte al hacer clic */
+        outline: none;
+    }
+
+/* 5. Botones */
+.btn {
+    padding: 10px 25px;
+    border: 1px solid #000000;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    font-family: 'Times New Roman', 'Times New Roman MT', serif;
+    text-transform: uppercase;
+}
+
+.btn-primary {
+    background-color: #1693A5;
+    color: #FFFFFF;
+    border-color: #1693A5;
+}
+
+    .btn-primary:hover {
+        background-color: #000000; /* Efecto hover usando la paleta */
+        color: #FFFFFF;
+        border-color: #000000;
+    }
+
+.btn-secondary {
+    background-color: #D8D8C0;
+    color: #000000;
+    margin-left: 10px;
+}
+
+    .btn-secondary:hover {
+        background-color: #000000;
+        color: #FFFFFF;
+    }
+
+/* 6. Validaciones y Alertas */
+.error-message {
+    color: #000000; /* Las validaciones irán en negro pero en negrita y cursiva */
+    font-size: 13px;
+    margin-top: 4px;
+    display: block;
+    font-style: italic;
+    font-weight: bold;
+    border-left: 3px solid #000000;
+    padding-left: 5px;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: center;
+    border: 2px solid #000000;
+}
+
+.alert-success {
+    background-color: #FFFFFF;
+    color: #1693A5;
+    border-color: #1693A5;
+}
+
+.alert-danger {
+    background-color: #D8D8C0;
+    color: #000000;
+}
+
+/* 7. Tabla (GridView) */
+.grid-view {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 2px solid #000000;
+}
+
+    .grid-view th {
+        background-color: #1693A5;
+        color: #FFFFFF;
+        padding: 12px;
+        text-align: left;
+        border: 1px solid #000000;
+        font-weight: bold;
+    }
+
+    .grid-view td {
+        padding: 10px;
+        border: 1px solid #000000;
+        color: #000000;
+        background-color: #FFFFFF;
+    }
+
+    /* Filas alternas usando el beige de la paleta */
+    .grid-view tr:nth-child(even) td {
+        background-color: #D8D8C0;
+    }
+
+    .grid-view tr:hover td {
+        background-color: #1693A5;
+        color: #FFFFFF;
+    }
+
+    /* Enlaces de la tabla (Editar/Eliminar) */
+    .grid-view a {
+        color: #1693A5;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    .grid-view tr:hover a {
+        color: #FFFFFF; /* Cambia a blanco cuando se pasa el mouse sobre la fila */
+    }
